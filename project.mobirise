@@ -1,6 +1,6 @@
 {
   "settings": {
-    "currentPage": "index.html",
+    "currentPage": "testpage.html",
     "name": "MG Rover",
     "theme": {
       "name": "mobirise3",
@@ -15010,9 +15010,9 @@
               "class": "card-img-top",
               "width": 600,
               "active": true,
-              "link": "",
+              "link": "previews.html",
               "alt": "",
-              "linkInNewWindow": false
+              "linkInNewWindow": true
             }
           },
           "media2": {
@@ -15131,7 +15131,7 @@
             "paddingBottom": "1",
             "bgColor": "#475577"
           },
-          "text": "<p><i>Information is referenced only to our 1996 Rover 200 and 2004 ZR 120+ <a href=\"https://mgrover200.github.io/previews.html\" class=\"text-success\">Previews</a></i></p>",
+          "text": "<p><i>Information is referenced only to our 1996 Rover 200 and 2004 ZR 120+ <a href=\"previews.html\" class=\"text-primary\" target=\"_blank\">Previews</a></i></p>",
           "_tags": [
             "Theme"
           ],
