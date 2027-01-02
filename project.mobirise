@@ -1,6 +1,6 @@
 {
   "settings": {
-    "currentPage": "index.html",
+    "currentPage": "coolsensor.html",
     "name": "MG Rover",
     "theme": {
       "name": "mobirise3",
@@ -28,7 +28,7 @@
       ]
     },
     "versionFirst": "3.12.1",
-    "uniqCompNum": 9230,
+    "uniqCompNum": 9231,
     "versionPublish": "5.6.0",
     "favicon": "@PROJECT_PATH@/assets/images/favicon-128x128.png",
     "noImageResize": "true",
@@ -1388,7 +1388,7 @@
             "showButtons": false,
             "inverse": true,
             "imageSize": 50,
-            "paddingTop": "1",
+            "paddingTop": 0,
             "paddingBottom": 0,
             "bgImageRadio": false,
             "bgImage": "@THEME_PATH@/components/_images/jumbotron.jpg",
@@ -1407,7 +1407,7 @@
             "image": {
               "active": true,
               "width": 1400,
-              "src": "@PROJECT_PATH@/assets/images/49-mg-rover-sensors%20for%20rover%20coolant-500x100.jpg",
+              "src": "@PROJECT_PATH@/assets/images/50-coolant%20warning%20modules-500x200.jpg",
               "link": "",
               "alt": "",
               "linkInNewWindow": false
@@ -1424,25 +1424,21 @@
               "size": 0
             }
           },
-          "title": "<span style=\"font-weight: 400;\"><i>Parts required for installation</i></span>",
-          "text": "Coolant Tank RPCF000160 Sensor RPCJ000040. peizo buzzer and dashboard bulb, are an easy fit. and a really good back-up..&nbsp;",
+          "title": "<span style=\"font-weight: normal;\"><i>Parts required for installation</i></span>",
+          "text": "Coolant Tank RPCF000160. Sensor RPCJ000040. Peizo buzzer and Dashboard bulb, are an easy fit, and a really good back-up.&nbsp;",
           "buttons": "<a data-app-btn=\"true\" class=\"btn btn-primary\" href=\"https://mobirise.com\">MORE</a>",
           "_tags": [
             "Theme"
           ],
           "_name": "msg-box5",
+          "_anchor": "msg-box5-74e",
           "_styles": {
             "H3": {
-              "font-size": "22px",
               "font-family": "'Raleway', sans-serif",
               "googleLink": "https://fonts.googleapis.com/css?family=Raleway:400,300,700",
-              "color": "#000000"
-            },
-            "P": {
-              "color": "#000000"
+              "font-size": "22px"
             }
-          },
-          "_anchor": "msg-box5-719"
+          }
         },
         {
           "_params": {
